@@ -1,4 +1,4 @@
-# Ruby Rose Mendoza
+# Ruby Rose
 
 Hotel manager turned Voice AI builder, based in the Philippines.
 
