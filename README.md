@@ -20,4 +20,4 @@ Hotel manager turned Voice AI builder. Building a voice AI concierge for hotels.
 ## Connect
 
 - Devpost: https://devpost.com/rubyrosemendoza2
-- GitHub: https://github.com/rubyrosemendoza2-design
+- GitHub: https://github.com/rubyrosemendoza
